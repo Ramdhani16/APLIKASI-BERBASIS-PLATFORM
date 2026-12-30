@@ -117,6 +117,4 @@ Password disimpan sebagai hash, session ID diganti setelah login, hak akses dipe
 - Model dan controller terpisah untuk Dosen, Mata Kuliah, dan KRS
 - Ubah KRS dan batas jumlah SKS
 
----
 
-*Proyek untuk keperluan pembelajaran. Disusun dengan bantuan AI (Claude).*
